@@ -35,9 +35,6 @@ I'm passionate about creating immersive gaming experiences and exploring cutting
 - 💼 LinkedIn: [hakhyunkim](https://www.linkedin.com/in/hakhyunkim/)
 - 🐦 Twitter: [@YourTwitterHandle]
 
-### 📊 GitHub Stats
-
-![Hakhyun's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hakhyun-Kim&show_icons=true&theme=radical)
 
 ---
 
