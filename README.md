@@ -13,28 +13,13 @@ I'm passionate about creating immersive gaming experiences and exploring cutting
 - Graphics Programming
 - Game Physics & AI
 
-**Blockchain & Web3:**
-- Smart Contract Development
-- Rust
-- DeFi Protocols
-- NFT Gaming
-- Web3 Integration
-
 **Other Technologies:**
 - Git / GitHub
-
-### 🚀 Current Projects
-
-- 🔗 Developing blockchain-based games
-- 🌐 Creating Web3 gaming experiences
-- 📈 Building trading applications
 
 ### 📫 Get In Touch
 
 - 📧 Email: [hakhyun.2023@gmail.com](mailto:hakhyun.2023@gmail.com)
 - 💼 LinkedIn: [hakhyunkim](https://www.linkedin.com/in/hakhyunkim/)
-- 🐦 Twitter: [@YourTwitterHandle]
-
 
 ---
 
