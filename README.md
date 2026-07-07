@@ -25,9 +25,16 @@ Recently, I've been exploring **AI-assisted development**, applying LLMs to real
 - VR/MR development (OpenXR)
 - Live service games & server-side validation
 
-**Currently Exploring**
-- AI-assisted coding workflows
-- LLM applications for developers
+### 🤖 AI-Assisted Coding Workflows
+
+Lately I've been building complete projects end-to-end with LLM-assisted development — treating AI as a pair programmer across games, web apps, and quant tooling. Recent public repos:
+
+- **[MonsterTower](https://github.com/Hakhyun-Kim/MonsterTower)** — Roblox tower-climbing game built with Luau + Rojo: dodge monsters and race to the top of a 5-floor tower
+- **[MagicCard](https://github.com/Hakhyun-Kim/MagicCard)** — Kid-friendly animal card battle game (TypeScript + Vite, no game engine) that sneaks in mental-math practice through mana, damage, and combo rules
+- **[QuantGimp](https://github.com/Hakhyun-Kim/QuantGimp)** — Cross-venue crypto execution framework in Python: KRW spot + USDT perp hedging with a pluggable strategy layer, live dashboard, and shadow-trading mode
+- **[Quant](https://github.com/Hakhyun-Kim/Quant)** — KOSDAQ equity screener & backtester with zero look-ahead bias, rebalancing simulation, and interactive Plotly dashboards
+- **[Omok](https://github.com/Hakhyun-Kim/Omok)** — Touch-optimized 2D/3D Gomoku web app with drag-aim pointer snapping and Three.js rendering — no install, runs straight in the browser
+- **[SpotTheDiff](https://github.com/Hakhyun-Kim/SpotTheDiff)** — Spot-the-difference game built in Python
 
 ### 📫 Get In Touch
 
