@@ -2,7 +2,9 @@
 
 ## 🎮 Senior Software Engineer — Games & Real-Time Technology
 
-Software engineer with **13+ years in the game industry**, spanning engine development, performance optimization, VR/MR, and live service games. I've worked across the full spectrum — from AAA support at **Unity Technologies** and gameplay systems at **NEXON**, to engine middleware at **Havok** and enterprise VR at **Varjo** — helping studios of every size ship better games.
+🏠 **Portfolio & Blog: [hakhyun-kim.github.io](https://hakhyun-kim.github.io)** — full career timeline, projects, and 15 years of dev writing (한국어 블로그 포함)
+
+Software engineer with **15+ years in games and real-time 3D**, spanning engine development, performance optimization, VR/MR, autonomous-driving simulation, and live service games. I've worked across the full spectrum — from AAA support at **Unity Technologies** and gameplay systems at **NEXON**, to engine middleware at **Havok**, enterprise VR at **Varjo**, and AV sensor simulation at **42dot** — helping studios of every size ship better games.
 
 Recently, I've been exploring **AI-assisted development**, applying LLMs to real-world developer workflows.
 
@@ -10,6 +12,7 @@ Recently, I've been exploring **AI-assisted development**, applying LLMs to real
 
 - **Unity Technologies** — Senior Developer Support Engineer: resolved complex technical issues for indie studios through AAA publishers; deep work on performance profiling and deterministic physics with DOTS
 - **Varjo (Finland)** — Unreal VR Developer: built enterprise MR applications on OpenXR and optimized rendering pipelines for low-latency, high-resolution VR
+- **42dot** — Simulation Engineer: built a high-fidelity UE4 simulator for autonomous-vehicle sensor validation (LiDAR/radar/camera) and contributed to the CARLA open-source simulator
 - **NEXON Korea** — Senior Programmer: developed C++/Unreal Engine 4 gameplay systems with a focus on performance and scalability; mentored junior programmers
 - **Havok (Trinigy → Intel)** — Korea Technical Team Manager: led engine/middleware technical support across Korea and Asia; architected .NET ↔ C++ tooling for game engine workflows
 - **Solana Foundation** — Games Tech Lead (APAC): served as technical partner to game startups, prototyping integrations and guiding teams from ideation to scale
@@ -38,6 +41,7 @@ Lately I've been building complete projects end-to-end with LLM-assisted develop
 
 ### 📫 Get In Touch
 
+- 🏠 Website: [hakhyun-kim.github.io](https://hakhyun-kim.github.io) · [Blog (한국어)](https://hakhyun-kim.github.io/blog/)
 - 📧 Email: [hakhyun.2023@gmail.com](mailto:hakhyun.2023@gmail.com)
 - 💼 LinkedIn: [hakhyunkim](https://www.linkedin.com/in/hakhyunkim/)
 - 📍 Seoul, Korea
