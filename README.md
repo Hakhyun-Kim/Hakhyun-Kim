@@ -8,6 +8,8 @@ Software engineer with **15+ years in games and real-time 3D**, spanning engine 
 
 Recently, I've been exploring **AI-assisted development**, applying LLMs to real-world developer workflows.
 
+🧠 **Currently studying deep learning** (mentor-guided) — fine-tuning ResNet18 on Stanford 40 Actions, targeting 80% test accuracy. Follow along: [deep-learning-study](https://github.com/Hakhyun-Kim/deep-learning-study) · [live experiment dashboard](https://hakhyun-kim.github.io/deep-learning-study/)
+
 ### 💼 Career Highlights
 
 - **Unity Technologies** — Senior Developer Support Engineer: resolved complex technical issues for indie studios through AAA publishers; deep work on performance profiling and deterministic physics with DOTS
