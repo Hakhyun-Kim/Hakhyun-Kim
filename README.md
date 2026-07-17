@@ -32,12 +32,12 @@ Recently, I've been exploring **AI-assisted development**, applying LLMs to real
 
 ### 🤖 AI-Assisted Coding Workflows
 
-Lately I've been building complete projects end-to-end with LLM-assisted development — treating AI as a pair programmer across games, web apps, and quant tooling. Recent public repos:
+Lately I've been building complete projects end-to-end with LLM-assisted development — treating AI as a pair programmer across games, web apps, AI-native products (MCP servers, RAG), and quant tooling. Recent public repos:
 
+- **[kimp-mcp](https://github.com/Hakhyun-Kim/kimp-mcp)** — **MCP (Model Context Protocol)** server in Rust that feeds AI assistants live crypto market context: KRW/USDT kimchi-premium across Korean spot and global perp venues, the domestic USD/KRW quote, funding carry, order books, premium history with percentiles, and hedge-cost / PnL-decomposition calculators. Read-only, signal-free, no API keys — a demo of packaging domain data as an AI-native product
 - **[MonsterTower](https://github.com/Hakhyun-Kim/MonsterTower)** — Roblox tower-climbing game built with Luau + Rojo: dodge monsters and race to the top of a 5-floor tower
 - **[MagicCard](https://github.com/Hakhyun-Kim/MagicCard)** — Kid-friendly animal card battle game (TypeScript + Vite, no game engine) that sneaks in mental-math practice through mana, damage, and combo rules
 - **[mart-wine-rag](https://github.com/Hakhyun-Kim/mart-wine-rag)** — Bilingual (KR/EN) **RAG** demo: wine recommendations grounded in a curated catalog of Korean mart shelves — multilingual E5 embeddings, local/Pinecone vector index, Streamlit chat
-- **[QuantGimp](https://github.com/Hakhyun-Kim/QuantGimp)** — Cross-venue crypto execution framework in Python: KRW spot + USDT perp hedging with a pluggable strategy layer, live dashboard, and shadow-trading mode. Includes an **LLM ops-briefing layer**: rule-based risk checks distilled into a daily operations digest (generated off-box via Claude, so the trading process never calls an LLM)
 - **[Quant](https://github.com/Hakhyun-Kim/Quant)** — KOSDAQ equity screener & backtester with zero look-ahead bias, rebalancing simulation, and interactive Plotly dashboards
 - **[Omok](https://github.com/Hakhyun-Kim/Omok)** — Touch-optimized 2D/3D Gomoku web app with drag-aim pointer snapping and Three.js rendering — no install, runs straight in the browser
 - **[SpotTheDiff](https://github.com/Hakhyun-Kim/SpotTheDiff)** — Spot-the-difference game built in Python
