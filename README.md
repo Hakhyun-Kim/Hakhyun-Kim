@@ -8,7 +8,7 @@ Software engineer with **15+ years in games and real-time 3D**, spanning engine 
 
 Recently, I've been exploring **AI-assisted development**, applying LLMs to real-world developer workflows.
 
-🧠 **Currently studying deep learning** — fine-tuning ResNet18 on Stanford 40 Actions, targeting 80% test accuracy. Follow along: [deep-learning-study](https://github.com/Hakhyun-Kim/deep-learning-study) · [live experiment dashboard](https://hakhyun-kim.github.io/deep-learning-study/)
+🧠 **Currently studying deep learning in public** — fine-tuning ResNet18 on Stanford 40 Actions (targeting 80% test accuracy), then pose estimation with Simple Baselines on MPII. Follow along: [deep-learning-study](https://github.com/Hakhyun-Kim/deep-learning-study) · [live experiment dashboard](https://hakhyun-kim.github.io/deep-learning-study/) · [pose-estimation-study](https://github.com/Hakhyun-Kim/pose-estimation-study)
 
 ### 💼 Career Highlights
 
@@ -34,8 +34,11 @@ Recently, I've been exploring **AI-assisted development**, applying LLMs to real
 
 Lately I've been building complete projects end-to-end with LLM-assisted development — treating AI as a pair programmer across games, web apps, AI-native products (MCP servers, RAG), and quant tooling. Recent public repos:
 
+- **[giwa-village](https://github.com/Hakhyun-Kim/giwa-village)** (기와장터) — **[Live demo ▶](https://hakhyun-kim.github.io/giwa-village/)** · On-chain hanok marketplace: connect a wallet, roam the village as an avatar, and open a street stall that persists after you disconnect. Real payments on GIWA Sepolia via a Solidity market contract with escrow + ERC-1155 coupon minting, Dojang verified-merchant badges, and UP.ID name resolution — an on-chain retelling of Ragnarok's Prontera stall culture
 - **[kimp-mcp](https://github.com/Hakhyun-Kim/kimp-mcp)** — **MCP (Model Context Protocol)** server in Rust that feeds AI assistants live crypto market context: KRW/USDT kimchi-premium across Korean spot and global perp venues, the domestic USD/KRW quote, funding carry, order books, premium history with percentiles, and hedge-cost / PnL-decomposition calculators. Read-only, signal-free, no API keys — a demo of packaging domain data as an AI-native product
-- **[MonsterTower](https://github.com/Hakhyun-Kim/MonsterTower)** — Roblox tower-climbing game built with Luau + Rojo: dodge monsters and race to the top of a 5-floor tower
+- **[dungeon100](https://github.com/Hakhyun-Kim/dungeon100)** (백층 던전) — **[Play in browser ▶](https://hakhyun-kim.github.io/dungeon100/)** · 3D roguelike that procedurally generates a fresh dungeon every run on the way down to floor 100 — reward-card build crafting and a math-runner treasure minigame. React + three.js, seeded RNG, zero external assets. Built for the NAN 2026 (NHN Game × AI Hackathon) pre-assignment
+- **[door-runner](https://github.com/Hakhyun-Kim/door-runner)** (두 문 러너) — **[Play in browser ▶](https://hakhyun-kim.github.io/door-runner/)** · 3D endless math runner where you answer by running bodily through the correct door — 240 problems across all six elementary grades. The original of the "two doors" mechanic that dungeon100 absorbed as its treasure minigame
+- **[AINewsCurator](https://github.com/Hakhyun-Kim/AINewsCurator)** — **[Live demo ▶](https://hakhyun-kim.github.io/AINewsCurator/)** · Economy/business news from the last 24 hours (politics and sports filtered out) with an **ask-the-news** mode that cites every source. Fully **keyless RAG** — on-device embeddings and a local WebGPU model run the whole loop in the browser, no server, no API key
 - **[MagicCard](https://github.com/Hakhyun-Kim/MagicCard)** — Kid-friendly animal card battle game (TypeScript + Vite, no game engine) that sneaks in mental-math practice through mana, damage, and combo rules
 - **[mart-wine-rag](https://github.com/Hakhyun-Kim/mart-wine-rag)** — Bilingual (KR/EN) **RAG** demo: wine recommendations grounded in a curated catalog of Korean mart shelves — multilingual E5 embeddings, local/Pinecone vector index, Streamlit chat
 - **[Quant](https://github.com/Hakhyun-Kim/Quant)** — KOSDAQ equity screener & backtester with zero look-ahead bias, rebalancing simulation, and interactive Plotly dashboards
