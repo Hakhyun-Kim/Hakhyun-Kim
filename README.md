@@ -8,7 +8,7 @@ Software engineer with **15+ years in games and real-time 3D**, spanning engine 
 
 Recently, I've been exploring **AI-assisted development**, applying LLMs to real-world developer workflows.
 
-🧠 **Currently studying deep learning in public** — fine-tuning ResNet18 on Stanford 40 Actions (targeting 80% test accuracy), then pose estimation with Simple Baselines on MPII. Follow along: [deep-learning-study](https://github.com/Hakhyun-Kim/deep-learning-study) · [live experiment dashboard](https://hakhyun-kim.github.io/deep-learning-study/) · [pose-estimation-study](https://github.com/Hakhyun-Kim/pose-estimation-study)
+🧠 **Studying in public** — deep learning (ResNet18 on Stanford 40 Actions, pose estimation on MPII) and simulation & robotics (Isaac Sim, CAD → OpenUSD). Details in [Research & Study](#-research--study) below.
 
 ### 💼 Career Highlights
 
@@ -46,6 +46,15 @@ Lately I've been building complete projects end-to-end with LLM-assisted develop
 - **[Quant](https://github.com/Hakhyun-Kim/Quant)** — KOSDAQ equity screener & backtester with zero look-ahead bias, rebalancing simulation, and interactive Plotly dashboards
 - **[Omok](https://github.com/Hakhyun-Kim/Omok)** — Touch-optimized 2D/3D Gomoku web app with drag-aim pointer snapping and Three.js rendering — no install, runs straight in the browser
 - **[SpotTheDiff](https://github.com/Hakhyun-Kim/SpotTheDiff)** — Spot-the-difference game built in Python
+
+### 🔬 Research & Study
+
+Learning in public, on two tracks — deep learning, and where my simulation background meets Physical AI. Every experiment is scripted and reproducible, and the failures get written down too.
+
+- **[deep-learning-study](https://github.com/Hakhyun-Kim/deep-learning-study)** — **[Live dashboard ▶](https://hakhyun-kim.github.io/deep-learning-study/)** · Fine-tuning ResNet18 on Stanford 40 Actions, targeting 80% test accuracy. Every run logs to a dashboard the repo publishes itself
+- **[pose-estimation-study](https://github.com/Hakhyun-Kim/pose-estimation-study)** — Simple Baselines (ECCV 2018) with a ResNet18 backbone on MPII, targeting PCKh@0.5 of 85%
+- **[isaac-sim-test](https://github.com/Hakhyun-Kim/isaac-sim-test)** — Seven headless **NVIDIA Isaac Sim** experiments: rigid-body physics, Replicator RGB capture, a 9-DOF Franka articulation, pixel-aligned depth + semantic segmentation, domain randomization, RTX LiDAR point clouds, and a sim-ready OpenUSD scene authored file-first. Run on a 4 GB laptop GPU — half the minimum spec, and finding out what breaks is part of the experiment
+- **[step-to-usd](https://github.com/Hakhyun-Kim/step-to-usd)** — **STEP (CAD B-rep) → simulation-ready OpenUSD**: OpenCASCADE tessellation with tolerance control, separate asset/scene layers with instanceable references, PBR material and colliders. Mass properties come from the B-rep rather than the mesh, so physics doesn't shift when visual LOD does — validated by re-reading the authored files from disk
 
 ### 📫 Get In Touch
 
