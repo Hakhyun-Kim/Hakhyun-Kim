@@ -6,7 +6,7 @@
 
 Software engineer with **15+ years in games and real-time 3D**, spanning engine development, performance optimization, VR/MR, autonomous-driving simulation, and live service games. I've worked across the full spectrum — from AAA support at **Unity Technologies** and gameplay systems at **NEXON**, to engine middleware at **Havok**, enterprise VR at **Varjo**, and AV sensor simulation at **42dot** — helping studios of every size ship better games.
 
-Recently, I've been exploring **AI-assisted development**, applying LLMs to real-world developer workflows — and since July 2026, I'm in **Wanted PotenUp's AI-agent development track** (full-time).
+Recently, I've been exploring **AI-assisted development**, applying LLMs to real-world developer workflows — and since July 2026, I'm in **Wanted PotenUp's AI-agent development track**.
 
 🧠 **Studying in public** — deep learning (Stanford 40 Actions, MPII pose), retrieval-augmented generation, and simulation & robotics (Isaac Sim, CAD → OpenUSD). Details in [Research & Study](#-research--study) below.
 
