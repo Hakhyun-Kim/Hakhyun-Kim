@@ -1,51 +1,25 @@
 # 👋 Hi, I'm Hakhyun Kim
 
-## 🎮 Senior Software Engineer — Games & Real-Time Technology
+I build software that runs in real time — game engines, XR, simulation.
 
-🏠 **Portfolio & Blog: [hakhyun-kim.github.io](https://hakhyun-kim.github.io)** — full career timeline, projects, and 15 years of dev writing (한국어 블로그 포함)
+Lately I've been working on one question: **how far can a single engineer get when AI agents do the designing, the balancing, and the verifying?** Four games in four genres so far, and the method written down so anyone can run it.
 
-Software engineer with **15+ years in games and real-time 3D**, spanning engine development, performance optimization, VR/MR, autonomous-driving simulation, and live service games. I've worked across the full spectrum — from AAA support at **Unity Technologies** and gameplay systems at **NEXON**, to engine middleware at **Havok**, enterprise VR at **Varjo**, and AV sensor simulation at **42dot** — helping studios of every size ship better games.
+That question comes out of real-time work since 2003 — Ragnarok Online client code, engine support at **Havok** and **Unity**, human-eye-resolution VR at **Varjo**, autonomous-driving simulation at **42dot**, games ecosystem engineering at **Solana Foundation**.
 
-Recently, I've been exploring **AI-assisted development**, applying LLMs to real-world developer workflows — and since July 2026, I'm in **Wanted PotenUp's AI-agent development track**.
+🏠 **[hakhyun-kim.github.io](https://hakhyun-kim.github.io)** — the work, the research, and 15 years of dev writing (한국어 블로그 포함)
 
-🧠 **Studying in public** — deep learning (Stanford 40 Actions, MPII pose), retrieval-augmented generation, and simulation & robotics (Isaac Sim, CAD → OpenUSD). Details in [Research & Study](#-research--study) below.
+### 🎮 What I'm Building
 
-### 💼 Career Highlights
+The first one is the method. The rest are the evidence that it holds up.
 
-- **Solana Foundation** — Ecosystem Engineer / Games Tech Lead (APAC): technical partner to game studios and startups across APAC — often working directly with founders and CTOs; shipped open-source Unreal/Unity SDKs and designed blockchain infrastructure for games
-- **Unity Technologies** — Senior Developer Support Engineer: resolved complex 3D graphics, rendering, and performance issues for studios from indie to AAA; deep work on profiling and deterministic physics with DOTS
-- **42dot** — Simulation Engineer: built a high-fidelity UE4 simulator for autonomous-vehicle sensor validation (LiDAR/radar/camera) and contributed to the CARLA open-source simulator ([PR #2916](https://github.com/carla-simulator/carla/pull/2916), merged)
-- **Varjo (Finland)** — Unreal VR Developer: enterprise MR on OpenXR, quad-view human-eye-resolution rendering optimization, and the headset hardware test process — automated + manual suites with image-comparison verification
-- **Critical Force (Finland)** — Senior Programmer on Critical Ops, a live multiplayer FPS: server-side validation incl. live anti-cheat response, live-ops telemetry, and C++ crash/memory-leak reduction
-- **NEXON Korea** — Senior Programmer: C++/UE4 online action game on Unreal dedicated servers — PhysX-based physics systems and Behavior-Tree boss AI; introduced code review and build automation to the team; mentored junior programmers
-- **Havok (Trinigy → Intel)** — Korea Technical Team Manager: engineer on Trinigy's Vision Engine (hands-on Direct3D 9/11 rendering backends), then founding member of the Havok Korea office — engine/middleware support across Korea & Asia (Havok Physics/Animation/AI/Vision on PlayStation, Xbox, Wii, Windows)
-- **GoldEngine Soft (Shanghai)** — Founding Engineer: engine modules, tooling, and CI/CD from scratch in C++
-- Started out as a client programmer on **Ragnarok Online** at Gravity — 1M+ concurrent players across 10+ countries 🗡️
-
-### 🛠️ Skills & Technologies
-
-**Game Development**
-- Unity (DOTS, performance profiling) / Unreal Engine (C++, Blueprints)
-- C / C++ / C# / Python / TypeScript
-- Game engine architecture & tooling
-- Graphics programming, physics, and rendering optimization
-- VR/MR development (OpenXR)
-- Live service games & server-side validation (incl. live anti-cheat response)
-- Docker (daily use) · GitHub Actions CI/CD
-
-### 🤖 AI-Assisted Coding Workflows
-
-Lately I've been building complete projects end-to-end with LLM-assisted development — treating AI as a pair programmer across games, web apps, AI-native products (MCP servers, agent tooling), and quant tooling. Recent public repos:
-
-- **[agentic-gamedev-playbook](https://github.com/Hakhyun-Kim/agentic-gamedev-playbook)** — The methodology behind the games below, written down: the AI designs, implements, balance-tests by playing hundreds of simulated runs itself, verifies through a harness it drives, and ships. Generalized from four games across different genres and frameworks — including the awkward fourth one with no death distribution to measure, which is what forced the source-cross-check and clock-injection chapters. Ships three ways from a single source — docs, a **Claude Code skill**, and a zero-dependency **MCP server** — with CI that breaks when the three drift apart
+- **[agentic-gamedev-playbook](https://github.com/Hakhyun-Kim/agentic-gamedev-playbook)** — **[Read it ▶](https://hakhyun-kim.github.io/agentic-gamedev-playbook/)** · The method behind everything below, written down: the AI designs, implements, balance-tests by playing hundreds of simulated runs itself, verifies through a harness it drives, and ships. Generalized from four games across different genres and frameworks — including the awkward fourth one with no death distribution to measure, which is what forced the source-cross-check and clock-injection chapters. Ships three ways from a single source — docs, a **Claude Code skill**, and a zero-dependency **MCP server** — with CI that breaks when the three drift apart
 - **[giwa-village](https://github.com/Hakhyun-Kim/giwa-village)** (기와장터) — **[Live demo ▶](https://hakhyun-kim.github.io/giwa-village/)** · **[Dev journal ▶](https://hakhyun-kim.github.io/giwa-village/journal.html)** · On-chain hanok marketplace: connect a wallet, roam the village as an avatar, and open a street stall that persists after you disconnect. Fully serverless — 10 verified Solidity contracts handle stalls with escrow + ERC-1155 coupons, guild co-op dungeons, a weekly boss fight, a campfire "warmth" mechanic, and a user-generated cosmetics workshop, plus a companion read SDK so external apps can query a wallet's on-chain social profile
 - **[dungeon100](https://github.com/Hakhyun-Kim/dungeon100)** (백층 던전) — **[Play in browser ▶](https://hakhyun-kim.github.io/dungeon100/)** · 3D roguelike that procedurally generates a fresh dungeon every run on the way down to floor 100 — reward-card build crafting and a math-runner treasure minigame. React + three.js, seeded RNG, zero external assets. Built for the NAN 2026 (NHN Game × AI Hackathon) pre-assignment
-- **[defenehero](https://github.com/Hakhyun-Kim/defenehero)** (용사 수학 디펜스) — **[Play in browser ▶](https://hakhyun-kim.github.io/defenehero/)** · 3D tower defense for kids where solving grade 3–6 math problems is how you earn gold, summon rolls, and fusion chances to hold the castle — lose it and star shards carry over into permanent meta upgrades. Zero audio files: ~30 sound effects and four adaptive BGM tracks are all synthesized live in Web Audio by a 16th-note step sequencer
+- **[defenehero](https://github.com/Hakhyun-Kim/defenehero)** (용사 수학 디펜스) — **[Play in browser ▶](https://hakhyun-kim.github.io/defenehero/)** · 3D tower defense for kids where math *is* the growth mechanic: heroes only get stronger by fusing, and every fusion opens a problem whose difficulty is set by what you're trying to build. Zero media files — the castle, terrain, and hero figures are generated in code, and ~30 sound effects plus four adaptive BGM tracks are synthesized live in Web Audio. Difficulty was tuned by a bot that plays hundreds of runs across three skill profiles
 - **[door-runner](https://github.com/Hakhyun-Kim/door-runner)** (두 문 러너) — **[Play in browser ▶](https://hakhyun-kim.github.io/door-runner/)** · 3D endless math runner where you answer by running bodily through the correct door — 240 problems across all six elementary grades. The original of the "two doors" mechanic that dungeon100 absorbed as its treasure minigame
 - **[MagicCard](https://github.com/Hakhyun-Kim/MagicCard)** — Kid-friendly animal card battle game (TypeScript + Vite, no game engine) that sneaks in mental-math practice through mana, damage, and combo rules
 - **[Quant](https://github.com/Hakhyun-Kim/Quant)** — KOSDAQ equity screener & backtester with zero look-ahead bias, rebalancing simulation, and interactive Plotly dashboards
 - **[Omok](https://github.com/Hakhyun-Kim/Omok)** — Touch-optimized 2D/3D Gomoku web app with drag-aim pointer snapping and Three.js rendering — no install, runs straight in the browser
-- **[SpotTheDiff](https://github.com/Hakhyun-Kim/SpotTheDiff)** — Spot-the-difference game built in Python
 
 ### 🔬 Research & Study
 
@@ -60,21 +34,33 @@ Learning in public, on three tracks — deep learning, retrieval-augmented gener
 
 ### 🎤 Talks & Writing
 
+- **Blog since 2010** — 70+ posts (한국어) at [hakhyun-kim.github.io/blog](https://hakhyun-kim.github.io/blog/) · SlideShare decks with **40K+ combined views**
 - Speaker at **KGC 2013** (Korea Games Conference) · lecture series at **Konkuk University** on game programming fundamentals & middleware
 - Developer workshops across Korea and Asia at Havok, Unity, and Solana Foundation
-- **Blog since 2010** — 60+ posts (한국어) at [hakhyun-kim.github.io/blog](https://hakhyun-kim.github.io/blog/) · SlideShare decks with **40K+ combined views**
 - Korean translation of the Solana developer docs (**SolanaKorean**)
 
-### 📫 Get In Touch
+### 🧭 Where This Came From
 
-- 🏠 Website: [hakhyun-kim.github.io](https://hakhyun-kim.github.io) · [Blog (한국어)](https://hakhyun-kim.github.io/blog/)
-- 📧 Email: [hakhyun.2023@gmail.com](mailto:hakhyun.2023@gmail.com)
-- 💼 LinkedIn: [hakhyunkim](https://www.linkedin.com/in/hakhyunkim/)
+The twenty-odd years the work above stands on.
+
+- **Solana Foundation** — Ecosystem Engineer / Games Tech Lead, APAC: open-source Unreal and Unity SDKs, prototypes built alongside founders, on-chain infrastructure for games
+- **Unity Technologies** — Senior Developer Support Engineer: graphics, rendering, and performance escalations for studios from indie to AAA; profiling methodology and deterministic physics with DOTS
+- **42dot** — Simulation Engineer: high-fidelity UE4 + CARLA simulator for AV sensor validation, with [PR #2916](https://github.com/carla-simulator/carla/pull/2916) merged into CARLA itself
+- **Varjo (Finland)** — Unreal VR Developer: quad-view human-eye-resolution rendering, enterprise MR on OpenXR, and the headset hardware test process
+- **Critical Force (Finland)** — Senior Programmer on Critical Ops: server-side validation, live anti-cheat response, telemetry, C++ crash and memory-leak work
+- **NEXON Korea** — Senior Programmer: C++/UE4 online action game on dedicated servers — PhysX-based simulation systems, Behavior-Tree boss AI, custom Blueprint nodes, build automation
+- **Havok (Trinigy → Intel)** — Korea Technical Team Manager: Direct3D 9/11 rendering backends at Trinigy HQ, then founding member of Havok Korea — engine and middleware support across Asia on PlayStation, Xbox, Wii, Windows
+- **GoldEngine Soft (Shanghai)** — Founding Engineer: engine modules, tooling, and CI/CD from scratch in C++
+- **Gravity** — Client Programmer on **Ragnarok Online**: overseas client development for an MMORPG serving 1M+ concurrent players across 10+ countries 🗡️
+
+### 📫 Say Hello
+
+Always up for a conversation about engines, simulation, or agent workflows — talks and workshops too.
+
+- 🏠 [hakhyun-kim.github.io](https://hakhyun-kim.github.io) · [Blog (한국어)](https://hakhyun-kim.github.io/blog/)
+- 📧 [hakhyun.2023@gmail.com](mailto:hakhyun.2023@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/hakhyunkim/)
 - 📍 Seoul, Korea
-
----
-
-*Building great games — and great tools for the people who make them.* 🎮✨
 
 <!---
 Hakhyun-Kim/Hakhyun-Kim is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
