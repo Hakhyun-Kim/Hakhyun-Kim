@@ -1,37 +1,19 @@
-# 👋 Hi, I'm Hakhyun Kim
+# Hakhyun Kim
 
-> I build software that runs in real time — game engines, XR, simulation.  
-> Exploring **how far a single engineer can get when AI agents do the designing, the balancing, and the verifying.**
+I work on build systems and CI/CD for autonomous-driving software at 42dot: fast x86 builds, simulation in CI, and AI-assisted build-log analysis.
 
----
+Before that, most of my work was real-time 3D: engine and middleware support at Havok and Unity, VR/MR rendering at Varjo, a UE4 sensor simulator at 42dot, games at NEXON and Critical Force, and games ecosystem work at the Solana Foundation.
 
-### 🌐 Main Website & Portfolio
+[hakhyun-kim.github.io](https://hakhyun-kim.github.io) · [LinkedIn](https://www.linkedin.com/in/hakhyunkim/) · [hakhyun.2023@gmail.com](mailto:hakhyun.2023@gmail.com) · Seoul, Korea
 
-All work, live game demos, AI research dashboards, and 15+ years of dev writing are hosted at:
+### Open source
 
-### 👉 **[hakhyun-kim.github.io](https://hakhyun-kim.github.io)**
+- [carla-simulator/carla #2916](https://github.com/carla-simulator/carla/pull/2916) (2020): shapes drawn with `debug.draw_line` no longer collide with vehicles.
+- [bab2min/Kiwi #261](https://github.com/bab2min/Kiwi/pull/261) (2026): `glue` and `space` ported into the C++ core and exposed through the C, Java and WASM bindings.
 
-[![Visit Website](https://img.shields.io/badge/Visit-hakhyun--kim.github.io-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://hakhyun-kim.github.io)
+### Recent projects, built with AI coding agents
 
----
-
-### 🚀 Quick Links on `hakhyun-kim.github.io`
-
-- 📘 **[Agentic GameDev Playbook](https://hakhyun-kim.github.io/agentic-gamedev-playbook/)** — The methodology behind AI-driven design, balancing, and verification.
-- 🎮 **Live Game Demos** — [giwa-village](https://hakhyun-kim.github.io/giwa-village/) · [dungeon100](https://hakhyun-kim.github.io/dungeon100/) · [defenehero](https://hakhyun-kim.github.io/defenehero/) · [door-runner](https://hakhyun-kim.github.io/door-runner/)
-- 🔬 **Research & Study** — [Deep Learning Dashboard](https://hakhyun-kim.github.io/deep-learning-study/) · [AINewsCurator (Keyless RAG)](https://hakhyun-kim.github.io/AINewsCurator/) · Isaac Sim & USD
-- ✍️ **Blog & Talks** — 70+ posts & conference decks at [hakhyun-kim.github.io/blog](https://hakhyun-kim.github.io/blog/)
-
----
-
-### 📫 Connect
-
-- 🏠 **Website**: [hakhyun-kim.github.io](https://hakhyun-kim.github.io)
-- 📝 **Blog (한국어)**: [hakhyun-kim.github.io/blog](https://hakhyun-kim.github.io/blog/)
-- 📧 **Email**: [hakhyun.2023@gmail.com](mailto:hakhyun.2023@gmail.com)
-- 💼 **LinkedIn**: [linkedin.com/in/hakhyunkim](https://www.linkedin.com/in/hakhyunkim/)
-- 📍 **Location**: Seoul, Korea
-
-<!---
-Hakhyun-Kim/Hakhyun-Kim is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
---->
+- [giwa-village](https://hakhyun-kim.github.io/giwa-village/): a 3D hanok market on the GIWA testnet, run fully on-chain with 10 verified contracts.
+- [dungeon100](https://hakhyun-kim.github.io/dungeon100/), [door-runner](https://hakhyun-kim.github.io/door-runner/), [defenehero](https://hakhyun-kim.github.io/defenehero/): 3D browser games.
+- [deep-learning-study](https://hakhyun-kim.github.io/deep-learning-study/): ResNet18 fine-tuning on Stanford 40 Actions, 80.71% test accuracy.
+- [AINewsCurator](https://github.com/Hakhyun-Kim/AINewsCurator): a RAG news reader that can run its model in the browser.
