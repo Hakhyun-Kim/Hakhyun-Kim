@@ -9,6 +9,7 @@ These days I work on builds, CI/CD and release: fast builds, tests and simulatio
 ### Open source
 
 - [carla-simulator/carla #2916](https://github.com/carla-simulator/carla/pull/2916) (2020): shapes drawn with `debug.draw_line` no longer collide with vehicles.
+- [EpicGames/UnrealEngine #3721](https://github.com/EpicGames/UnrealEngine/pull/3721) (2017, accepted): screenshots taken with F9 no longer capture every on-screen message. The link opens only for GitHub accounts linked to Epic Games.
 - [bab2min/Kiwi #261](https://github.com/bab2min/Kiwi/pull/261) (2026): `glue` and `space` ported into the C++ core and exposed through the C, Java and WASM bindings.
 
 ### Recent projects, built with AI coding agents
