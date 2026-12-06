@@ -14,8 +14,9 @@ These days I work on builds, CI/CD and release: fast builds, tests and simulatio
 
 ### Recent projects, built with AI coding agents
 
+- [DefenseHero (용사 수학 디펜스)](https://hakhyun-kim.github.io/defenehero/): a 3D tower defense where every hero fusion opens a math problem. Plays in the browser.
+- [dungeon100](https://hakhyun-kim.github.io/dungeon100/) and [door-runner](https://hakhyun-kim.github.io/door-runner/): 3D browser games.
 - [giwa-village](https://hakhyun-kim.github.io/giwa-village/): a 3D hanok market on the GIWA testnet, run fully on-chain with 10 verified contracts.
-- [dungeon100](https://hakhyun-kim.github.io/dungeon100/), [door-runner](https://hakhyun-kim.github.io/door-runner/), [defenehero](https://hakhyun-kim.github.io/defenehero/): 3D browser games.
 - [Waterpark](https://www.roblox.com/games/112783189669278): a Roblox game (Luau).
 - [deep-learning-study](https://hakhyun-kim.github.io/deep-learning-study/): ResNet18 fine-tuning on Stanford 40 Actions, 80.71% test accuracy.
 - [AINewsCurator](https://github.com/Hakhyun-Kim/AINewsCurator): a RAG news reader that can run its model in the browser.
