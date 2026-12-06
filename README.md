@@ -1,8 +1,8 @@
 # Hakhyun Kim
 
-I work on build systems and CI/CD for autonomous-driving software at 42dot: fast x86 builds, simulation in CI, and AI-assisted build-log analysis.
+Game developer and DevOps engineer. Most of my career has been real-time 3D and games: engine and middleware support at Havok and Unity, VR/MR rendering at Varjo, games at Gravity, NEXON and Critical Force, and games ecosystem work at the Solana Foundation.
 
-Before that, most of my work was real-time 3D: engine and middleware support at Havok and Unity, VR/MR rendering at Varjo, a UE4 sensor simulator at 42dot, games at NEXON and Critical Force, and games ecosystem work at the Solana Foundation.
+These days I work on builds, CI/CD and release: fast builds, tests and simulation that run in CI, and AI-assisted build-log analysis, so developers can try things in the same environment as their own PC.
 
 [hakhyun-kim.github.io](https://hakhyun-kim.github.io) · [LinkedIn](https://www.linkedin.com/in/hakhyunkim/) · [hakhyun.2023@gmail.com](mailto:hakhyun.2023@gmail.com) · Seoul, Korea
 
@@ -15,5 +15,6 @@ Before that, most of my work was real-time 3D: engine and middleware support at 
 
 - [giwa-village](https://hakhyun-kim.github.io/giwa-village/): a 3D hanok market on the GIWA testnet, run fully on-chain with 10 verified contracts.
 - [dungeon100](https://hakhyun-kim.github.io/dungeon100/), [door-runner](https://hakhyun-kim.github.io/door-runner/), [defenehero](https://hakhyun-kim.github.io/defenehero/): 3D browser games.
+- [Waterpark](https://www.roblox.com/games/112783189669278): a Roblox game (Luau).
 - [deep-learning-study](https://hakhyun-kim.github.io/deep-learning-study/): ResNet18 fine-tuning on Stanford 40 Actions, 80.71% test accuracy.
 - [AINewsCurator](https://github.com/Hakhyun-Kim/AINewsCurator): a RAG news reader that can run its model in the browser.
